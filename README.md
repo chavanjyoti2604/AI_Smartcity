@@ -1,15 +1,4 @@
-<p align="center">
-  <img src="assets/logo.png" alt="AI Smart City Dashboard Logo" width="200">
-</p>
-
-<h1 align="center">🏙️ AI Smart City Dashboard</h1>
-
-<p align="center">
-AI-Powered Urban Management Platform for Smart Governance, Monitoring, and Citizen Engagement
-</p>
-
----
-
+# 🏙️ AI Smart City Dashboard # 
 # 📖 Project Overview
 
 AI Smart City Dashboard is an intelligent city management platform designed to help city authorities monitor urban infrastructure, environmental conditions, and public services in real time.
